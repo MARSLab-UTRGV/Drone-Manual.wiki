@@ -1,3 +1,8 @@
+
+![20220907_102116](https://user-images.githubusercontent.com/43481041/189370471-4fbde871-c6db-46e6-8eb3-48d90473a310.jpg)
+![20220907_102213](https://user-images.githubusercontent.com/43481041/189370473-a50fd9f8-49c9-41e2-acbe-a9cbff902734.jpg)
+![20220907_102303](https://user-images.githubusercontent.com/43481041/189370474-4150f13a-50f8-45a9-9978-fb753be430de.jpg)
+
 # Assembling the arms
 ![20220906_154911](https://user-images.githubusercontent.com/43481041/189370395-a7dc33a7-66f8-466b-9e62-c5bc17d90315.jpg)
 ![20220906_155019](https://user-images.githubusercontent.com/43481041/189370396-6af8baf8-7aa3-4698-83ed-eb850605db7b.jpg)
