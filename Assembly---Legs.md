@@ -80,3 +80,5 @@ STEP 9:
 
 Repeat the same steps to assemble and attach the other leg.
 ```
+
+![20220907_102303](https://user-images.githubusercontent.com/43481041/189370474-4150f13a-50f8-45a9-9978-fb753be430de.jpg)
