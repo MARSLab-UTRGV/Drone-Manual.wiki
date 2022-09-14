@@ -82,3 +82,12 @@ Repeat the same steps to assemble and attach the other leg.
 ```
 
 ![20220907_102303](https://user-images.githubusercontent.com/43481041/189370474-4150f13a-50f8-45a9-9978-fb753be430de.jpg)
+
+##
+
+![20220906_163546](https://user-images.githubusercontent.com/43481041/189370435-317a0200-7932-4637-a8eb-410be9e05287.jpg)
+![20220906_163755](https://user-images.githubusercontent.com/43481041/189370437-c7c4af48-5c2e-4cde-a4b4-ab257f8d1307.jpg)
+![20220906_163856](https://user-images.githubusercontent.com/43481041/189370438-d3c64ef8-0d7e-4147-b823-fd10cec0596e.jpg)
+![20220906_164134](https://user-images.githubusercontent.com/43481041/189370441-2d36aca6-9699-423b-b671-2ab47136d44b.jpg)
+![20220906_164144](https://user-images.githubusercontent.com/43481041/189370443-3a9c07ab-924a-4d1b-be23-ff51bab27500.jpg)
+![20220906_164345](https://user-images.githubusercontent.com/43481041/189370446-141470ba-df9e-4497-82c1-141a6defa866.jpg)
