@@ -1,0 +1,1 @@
+The current drone manual uses the propellers included in the [Holybro X500 V2 Kit](http://www.holybro.com/product/x500-v2-kit/). In the future, the propellers are to be replaced using the [P 11*3.7 CF ](https://www.expressdroneparts.com/products/cf-11-3-7-carbon-propellers-set-cw-ccw) model.
