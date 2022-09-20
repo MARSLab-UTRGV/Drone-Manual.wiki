@@ -1,0 +1,3 @@
+https://hobbyking.com/en_us/turnigy-nano-tech-6000mah-4s-25-50c-lipo-pack-xt-90.html?wrh_pdp=2&utm_source=google&utm_medium=cpc&utm_campaign=google_us_shopping&countrycode=US&gclid=CjwKCAjw7vuUBhBUEiwAEdu2pHK62_5vQ4qx6-Er5HwARLANbKna_Fvc72d13FT3knmiatr06mBaeBoCAzMQAvD_BwE
+
+https://hobbyking.com/en_us/zippy-compact-6200mah-6s-40c-lipo-pack-xt90-1.html?queryID=f30390f25c6bd799c559b13c8896a8c4&objectID=71640&indexName=hbk_live_products_analytics
