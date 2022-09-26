@@ -1,4 +1,3 @@
-# Assembling the Legs
 ![20220907_095835](https://user-images.githubusercontent.com/43481041/189370447-3ece17d3-99b8-458c-9b23-0cd3bab550b0.jpg)
 
 ```
