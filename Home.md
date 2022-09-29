@@ -7,14 +7,14 @@ The wiki is split into two sections:
 2) The selection of parts of the drone
 
 Drone Assembly:
-https://github.com/MARSLab-UTRGV/drone-manual/wiki/Assembly---Legs
-https://github.com/MARSLab-UTRGV/drone-manual/wiki/Assembly---Arms---Base
-https://github.com/MARSLab-UTRGV/drone-manual/wiki/Assembly---Arms
-https://github.com/MARSLab-UTRGV/drone-manual/wiki/Assembly---Components-Holder
+[Part 1](https://github.com/MARSLab-UTRGV/drone-manual/wiki/Assembly---Legs)
+[Part 2](https://github.com/MARSLab-UTRGV/drone-manual/wiki/Assembly---Arms---Base)
+[Part 3](https://github.com/MARSLab-UTRGV/drone-manual/wiki/Assembly---Arms)
+[Part 4](https://github.com/MARSLab-UTRGV/drone-manual/wiki/Assembly---Components-Holder)
 
 Drone Parts:
-https://github.com/MARSLab-UTRGV/drone-manual/wiki/Parts---Battery
-https://github.com/MARSLab-UTRGV/drone-manual/wiki/Parts---Controller
-https://github.com/MARSLab-UTRGV/drone-manual/wiki/Parts---Flight-Controller
-https://github.com/MARSLab-UTRGV/drone-manual/wiki/Parts---Motors
+[Battery](https://github.com/MARSLab-UTRGV/drone-manual/wiki/Parts---Battery)
+[Remote Controller](https://github.com/MARSLab-UTRGV/drone-manual/wiki/Parts---Controller)
+[Flight Controller](https://github.com/MARSLab-UTRGV/drone-manual/wiki/Parts---Flight-Controller)
+[Motors](https://github.com/MARSLab-UTRGV/drone-manual/wiki/Parts---Motors)
 https://github.com/MARSLab-UTRGV/drone-manual/wiki/Parts---Propeller
