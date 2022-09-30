@@ -8,13 +8,13 @@ The wiki is split into two sections:
 
 Drone Assembly:
 
-[Part 1](https://github.com/MARSLab-UTRGV/drone-manual/wiki/Assembly---Legs)
+[Part 1 - Legs](https://github.com/MARSLab-UTRGV/drone-manual/wiki/Assembly---Legs)
 
-[Part 2](https://github.com/MARSLab-UTRGV/drone-manual/wiki/Assembly---Arms---Base)
+[Part 2 - Base](https://github.com/MARSLab-UTRGV/drone-manual/wiki/Assembly---Arms---Base)
 
-[Part 3](https://github.com/MARSLab-UTRGV/drone-manual/wiki/Assembly---Arms)
+[Part 3 - Arms](https://github.com/MARSLab-UTRGV/drone-manual/wiki/Assembly---Arms)
 
-[Part 4](https://github.com/MARSLab-UTRGV/drone-manual/wiki/Assembly---Components-Holder)
+[Part 4 - Mounting Plates](https://github.com/MARSLab-UTRGV/drone-manual/wiki/Assembly---Components-Holder)
 
 
 Drone Parts:
